@@ -1,6 +1,6 @@
 # How to set the application PATH environment variable - Windows
-* (Also - I get `python` not found/recognized)
-* (Also - `<application>` not found/recognized)
+* Also - `python` not found/recognized
+* Also - `<application>` not found/recognized
 
 ## GUI/Graphic (Easiest)
 * Click on the Windows Button to open the Start Menu
@@ -19,11 +19,13 @@
 * Click OK
 * Again, cick OK
 * Again, click OK
-* Test
+<hr>
+
+* Test the PATH Change:
     * Open a new PowerShell or Cmd prompt
     * Enter `python`
     * If your prompt changes to `>>>` you're in business
-    * If not, try going through the steps again and double checking your work.  If this doesn't work, please open an [issue](issues)
+    * If not, try going through the steps again and double checking your work.  If this doesn't work, please open an [issue](../issues).
 
 
 Note:  Tested on Windows 7
