@@ -2,9 +2,11 @@
 * Also - `python` not found/recognized
 * Also - `<application>` not found/recognized
 
-## GUI/Graphic (Easiest)
+## Change PATH using GUI/Graphical Tools (Easiest)
 * Click on the Windows Button to open the Start Menu
+    * ![Windows 7 Start Button](img/win7-start-button.png)
 * Right-click on Computer and select Properties
+    * ![Windows 7, Computer Icon, Properties](img/win7-comp-props.png)
 * Click on Advanced system settings
 * Click on Environment Variables
 * Under System variables, scroll down to find "Path" and select it
