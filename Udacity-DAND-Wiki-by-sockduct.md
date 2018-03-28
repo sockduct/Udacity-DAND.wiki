@@ -1,10 +1,5 @@
-# Attempt at a FAQ
-* I get `python` not found/recognized
-    * Also - `<application>` not found/recognized
-    * Also - How to set my application PATH environment variable
+# FAQ
+* [I get `python` not found/recognized](answers/PATH-Setup-in-Windows.md)
+    * [Also - `<application>` not found/recognized](answers/PATH-Setup-in-Windows.md)
+    * [Also - How to set my application PATH environment variable](answers/PATH-Setup-in-Windows.md)
 
-# Contents
-* How to set the application PATH environment variable
-    * Also - I get `python` not found/recognized
-    * Also - `<application>` not found/recognized
-        * Windows 7
