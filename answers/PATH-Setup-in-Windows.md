@@ -37,6 +37,11 @@
     * ![PowerShel, python REPL](img/ps-python.png)
     * If not, try going through the steps again and double checking your work.  If this doesn't work, please open an [issue](../issues).
 
+<hr>
+
+[Return to Wiki/FAQ Home Page](Udacity-DAND-Wiki-by-sockduct)
+
+<hr>
 
 Note:  Tested on Windows 7
 
