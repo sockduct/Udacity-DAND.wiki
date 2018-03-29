@@ -1,6 +1,4 @@
-# Overview of Data Science Resources
-
-## Fundamental Skills
+# Fundamental Skills
 * Academic Background
     * Artificial Intelligence/Machine Learning
     * Computer Science/Software Engineering

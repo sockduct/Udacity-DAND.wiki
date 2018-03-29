@@ -9,7 +9,7 @@
 <hr>
 
 # Data Science Resources
-* [Overview](Overview)
+* [Overview](Overview-of-Data-Science-Resources)
 
 <hr>
 
