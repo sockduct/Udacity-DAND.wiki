@@ -8,6 +8,10 @@
 
 <hr>
 
+Is an important question not answered?  Well then, please open an [issue](../issues/new)!
+
+<hr>
+
 * GitHub Wiki Reference
     * [Cloning Wiki to Local Repo](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/)
     * [GitHub Markup Repo](https://github.com/github/markup)

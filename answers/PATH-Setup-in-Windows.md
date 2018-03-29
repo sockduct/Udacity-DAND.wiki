@@ -39,6 +39,8 @@
 
 <hr>
 
+It didn't work for you?  Well then, please open an [issue](../issues/new)!
+
 [Return to Wiki/FAQ Home Page](Udacity-DAND-Wiki-by-sockduct)
 
 <hr>

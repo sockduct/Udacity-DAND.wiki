@@ -4,7 +4,7 @@
 
 ## Check app/executable accessible from PATH
 * Launch PowerShell
-    * Windows-Key + R to open Run Application Box
+    * Windows-Key + R to open Run Application Box (or Click on the Windows Start menu and then select Run...)
     * Enter: `powershell`
     * Click OK (or hit enter)
 * Use gcm (alias for Get-Command)
@@ -14,9 +14,9 @@
         ```
         C:\Users\jsmall> gcm atom
 
-        CommandType     Name                                               Version    Source
-        -----------     ----                                               -------    ------
-        Application     atom.cmd                                           0.0.0.0    C:\Users...
+        CommandType     Name                                 Version    Source
+        -----------     ----                                 -------    ------
+        Application     atom.cmd                             0.0.0.0    C:\Users...
 
 
         C:\Users\jsmall> 
@@ -24,14 +24,16 @@
     * Output if atom not installed correctly/not in PATH:
         ```
         C:\Users\jsmall> gcm atom
-        gcm : The term 'atom' is not recognized as the name of a cmdlet, function, script file,
-        or operable program. Check the spelling of the name, or if a path was included, verify
-        that the path is correct and try again.
+        gcm : The term 'atom' is not recognized as the name of a cmdlet, function,
+        script file, or operable program. Check the spelling of the name, or if a
+        path was included, verify that the path is correct and try again.
         At line:1 char:1
         + gcm atom
         + ~~~~~~~~~
-            + CategoryInfo          : ObjectNotFound: (atom1:String) [Get-Command], CommandNotFoundException
-            + FullyQualifiedErrorId : CommandNotFoundException,Microsoft.PowerShell.Commands.GetCommandCommand
+            + CategoryInfo          : ObjectNotFound: (atom1:String) [Get-Command],
+        CommandNotFoundException
+            + FullyQualifiedErrorId : CommandNotFoundException,Microsoft.PowerShell.
+        Commands.GetCommandCommand
 
         C:\Users\jsmall> 
         ```
@@ -46,10 +48,15 @@
 
         C:\Users\jsmall> 
         ```
-    * Additional information on atom:
-        `gcm atom | fl`
+    * Additional information on atom/PowerShell:
+        * `gcm atom | fl`
+        * `help gcm`
+        * `help gcm -online`
+        * `help about`
 
 <hr>
+
+It didn't work for you?  Well then, please open an [issue](../issues/new)!
 
 [Return to Wiki/FAQ Home Page](Udacity-DAND-Wiki-by-sockduct)
 
