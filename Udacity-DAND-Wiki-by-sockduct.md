@@ -5,6 +5,9 @@
 * [How to check if your application/executable is accessible (correctly in PATH)](Check-App-in-PATH)
     * [Also - Which executable am I using?](Check-App-in-PATH)
     * [Also - Where is my executable located?](Check-App-in-PATH)
+* [How do python classes work?](Python-Class-Basics)
+    * [Also - Basic python class overview/walk through](Python-Class-Basics)
+    * [Also - Difference between a python class and a class instance](Python-Class-Basics)
 
 <hr>
 
