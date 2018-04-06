@@ -1,7 +1,11 @@
-### Note:  Assuming Python 3.x
+# How do python classes work?
+* Also - Basic python class overview/walk through
+* Also - Difference between a python class and a class instance
+
+#### Note:  Assuming Python 3.x
 
 ## Initial Class Definition
-```
+```python
 # Class names should be Capitalized!
 # Think of a Python class as a factory - it produces instances
 # The class definition is the template for what's in the instances
@@ -9,11 +13,11 @@ class Mywidget:
     # Class level variable
     counter = 0
 
-    # Methods or functions in the class always have "self" as an argument
-    # by convention.  "self" represents an instance of the class.
+    # Methods or functions in the class always have "self" as an argument by convention
+    # "self" represents an instance of the class
     # __init__ is used to initialize a class instance
-    # In this case, we require a passed in name.  If a message is passed
-    # in we'll use that too, otherwise we default to None (empty).
+    # In this case, we also require the argument "name".  If "message" is passed in
+    # we'll use that too, otherwise we default to None (empty).
     def __init__(self, name, message=None):
         # These are instance variables - they're local to each instance
         self.name = name
@@ -31,7 +35,7 @@ class Mywidget:
 ```
 
 ## Example Walk Through
-```
+```python
 # Start the python shell/REPL:
 > python
 >>> # Paste in above class code
@@ -61,34 +65,30 @@ I have nothing to say!
 # We can also invoke class methods by passing in the instance:
 >>> Mywidget.talk(widget1)
 I have nothing to say!
-# As mentioned - self refers to a class instance.  Here we are
-# passing in the instance.
+# As mentioned - self refers to a class instance.  Here we are passing in the instance.
 
 # In this case below, the instance is passed in implicitly:
 >>> widget1.talk()
 I have nothing to say!
-# Here, the widget1 instance inherits the talk method from the
-# Mywidget class.  When the talk method is invoked, widget1 is
-# implicitly passed in as the instance (self argument).
+# Here, the widget1 instance inherits the talk method from the Mywidget class.  When the
+# talk method is invoked, widget1 is implicitly passed in as the instance (self argument).
 
-# By default, if you print/display a class instance, you get the
-# module name, the class name, and the object address location:
+# By default, if you print/display a class instance, you get the module name, the class
+# name, and the object address location:
 >>> widget1
 <__main__.Mywidget object at 0x04432ED0>
-# __main__ is the module, in this case it represents our
-# interactive Python session
+# __main__ is the module, in this case it represents our interactive Python session
 
-# What's generally more useful is if you override or overload
-# the defaults and instead show a more meaningful representation
-# of the instance.  One way to do that is by defining a
-# __repr__ method in the class:
+# What's generally more useful is if you override or overload the defaults and instead
+# show a more meaningful representation of the instance.  One way to do that is by
+# defining a __repr__ method in the class:
     def __repr__(self):
         return '<{}: name={}, message={}>'.format(
                 Mywidget.__name__, self.name, self.message)
 
-# If we go back and redefine the class with this method added,
-# when we display an instance we get this:
-# Recreate instance since we redefined the class:
+# If we go back and redefine the class with this method added, when we display an
+# instance we get back more useful data.  Note - we must recreate the instance since
+# we redefined the class:
 >>> widget1 = Mywidget('Alpha')
 >>> widget1
 <Mywidget: name=Alpha, message=None>
@@ -98,8 +98,7 @@ I have nothing to say!
 >>> Mywidget('Gamma', 'I am lost - no variable name references my instance object!')
 <Mywidget: name=Gamma, message=I am lost - no variable name references my instance object!>
 
-# If we check, we can see three instances of our class have been
-# created
+# If we check, we can see three instances of our class have been created
 >>> Mywidget.counter
 3
 
@@ -110,21 +109,21 @@ Traceback (most recent call last):
 TypeError: 'Mywidget' object is not callable
 'Mywidget' object is not callable
 
-# Why can we invoke a class but not an instance (by default)?
-# Because invoking a class creates an instance
-# To be able to invoke an instance, we would have to define
-# a callable method - as a quick example, we could add this
-# to the above class definition:
+# Why can we invoke a class but not an instance (by default)?  Because invoking a class
+# creates an instance.  To be able to invoke an instance, we would have to define a
+# callable method - as a quick example, we could add this to the above class definition:
     def __call__(self):
         print('I am invokable!')
-# Then we could invoke the instance:
+
+# Then after recreating the instance based on the new class definition, we could invoke
+# it:
 >>> widget3 = Mywidget('Delta', 'Run me!')
 >>> widget3()
 I am invokable!
 ```
 
 ## Final class definition - for reference
-```
+```python
 class Mywidget:
     # Class level variable
     counter = 0
@@ -155,4 +154,14 @@ class Mywidget:
     def __call__(self):
         print('I am invokable!')
 ```
+
+<hr>
+
+Questions/Problems?  Well then, please open an [issue](../issues/new)!
+
+[Return to Wiki/FAQ Home Page](Udacity-DAND-Wiki-by-sockduct)
+
+<hr>
+
+Note:  Tested on Windows 7 using Python 3.6
 
