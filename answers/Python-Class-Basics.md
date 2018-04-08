@@ -10,7 +10,7 @@
 # Think of a Python class as a factory - it produces instances
 # The class definition is the template for what's in the instances
 class Mywidget:
-    # Class level variable
+    # Class level variable - overly simplistic example
     counter = 0
 
     # Methods or functions in the class always have "self" as an argument by convention
@@ -44,28 +44,28 @@ class Mywidget:
 >>> Mywidget
 <class '__main__.Mywidget'>
 
-# Using the class method (embedded function) requires an instance:
+# The class method (embedded function) talk expects an instance
+# This is because is defined it to expect the argument self
 >>> Mywidget.talk()
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 TypeError: talk() missing 1 required positional argument: 'self'
 talk() missing 1 required positional argument: 'self'
 
-# However, we can access class level variables:
+# Class level variables can be accessed directly and don't require an instance:
 >>> Mywidget.counter
 0
 
 # Create an instance of the class:
 >>> widget1 = Mywidget('Alpha')
 
-# From the instance we can now invoke the method:
+# From the instance we can now invoke the class method:
 >>> widget1.talk()
 I have nothing to say!
 
-# We can also invoke class methods by passing in the instance:
+# We can also invoke class methods by passing in the instance as an argument:
 >>> Mywidget.talk(widget1)
 I have nothing to say!
-# As mentioned - self refers to a class instance.  Here we are passing in the instance.
 
 # In this case below, the instance is passed in implicitly:
 >>> widget1.talk()
